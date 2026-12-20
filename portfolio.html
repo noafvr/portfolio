@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Noa Faivre – Portfolio BTS SIO</title>
+<meta name="description" content="Portfolio de Noa Faivre, étudiant en BTS SIO au lycée Pasteur de Dole.">
+<style>
+  :root{--bg:#111315;--card:#1a1d20;--line:#2a2e33;--text:#e7e9ea;--muted:#9aa0a6;--accent:#7fb2ff}
+  *{box-sizing:border-box;margin:0;padding:0}
+  html{scroll-behavior:smooth}
+  body{font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.65;font-size:16px}
+  a{color:inherit}
+  .wrap{max-width:960px;margin:0 auto;padding:0 24px}
+
+  /* BARRE DU HAUT */
+  .bar{position:sticky;top:0;z-index:5;background:rgba(17,19,21,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+  .bar .wrap{display:flex;justify-content:space-between;align-items:center;height:56px}
+  .brand{font-weight:600;letter-spacing:.02em}
+  .bar nav{display:flex;gap:22px;font-size:.88rem}
+  .bar nav a{color:var(--muted);text-decoration:none}
+  .bar nav a:hover{color:var(--text)}
+
+  /* ACCUEIL */
+  .hero{padding:90px 0 70px;display:flex;gap:40px;align-items:center;justify-content:space-between}
+  .hero small{color:var(--accent);letter-spacing:.14em;text-transform:uppercase;font-size:.78rem}
+  h1{font-size:clamp(2.4rem,7vw,4rem);font-weight:700;line-height:1.05;margin:10px 0 14px;letter-spacing:-.02em}
+  .hero p{color:var(--muted);max-width:480px}
+  .btn{display:inline-block;margin-top:26px;padding:11px 22px;background:var(--text);color:var(--bg);text-decoration:none;font-weight:600;font-size:.9rem;border-radius:6px}
+  .btn:hover{background:var(--accent)}
+  .photo{width:190px;height:190px;border-radius:14px;overflow:hidden;background:var(--card);flex-shrink:0;border:1px solid var(--line)}
+  .photo img{width:100%;height:100%;object-fit:cover;display:block}
+
+  /* SECTIONS */
+  section{padding:50px 0;border-top:1px solid var(--line)}
+  h2{font-size:1.5rem;font-weight:600;margin-bottom:26px}
+  h2 span{color:var(--accent);margin-right:10px;font-weight:400}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:16px}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:22px}
+  .card h3{font-size:1rem;font-weight:600}
+  .meta{color:var(--accent);font-size:.82rem;margin:2px 0 10px}
+  .card ul{margin-left:18px;color:var(--muted);font-size:.92rem}
+  .card li{margin-bottom:3px}
+  .card p.txt{color:var(--muted);font-size:.92rem}
+  .tags{display:flex;flex-wrap:wrap;gap:8px}
+  .tags span{font-size:.85rem;padding:6px 14px;border:1px solid var(--line);border-radius:999px;color:var(--text)}
+
+  footer{padding:30px 0 40px;border-top:1px solid var(--line);color:var(--muted);font-size:.82rem;text-align:center}
+
+  @media(max-width:700px){
+    .bar nav{display:none}
+    .hero{flex-direction:column-reverse;align-items:flex-start;padding-top:50px;gap:28px}
+    .photo{width:130px;height:130px}
+  }
+</style>
+</head>
+<body>
+
+<div class="bar">
+  <div class="wrap">
+    <div class="brand">Noa Faivre</div>
+    <nav>
+      <a href="#formation">Formation</a>
+      <a href="#experiences">Expériences</a>
+      <a href="#competences">Compétences</a>
+      <a href="#projets">Projets</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</div>
+
+<div class="wrap">
+
+  <div class="hero">
+    <div>
+      
+      <small>BTS SIO – option SISR </small>
+      <h1>Noa Faivre</h1>
+      <p>Étudiant en BTS Services Informatiques aux Organisations au lycée Pasteur de Dole. Titulaire d'un Bac Pro CIEL, passionné par le matériel, les systèmes et les réseaux.</p>
+      <!-- IMPORTANT : le fichier PDF doit s'appeler exactement CV-Noa-Faivre.pdf et être dans le même dossier que index.html -->
+      <a class="btn" href="CV-Noa-Faivre.pdf" download>Télécharger mon CV</a>
+    </div>
+    <!-- MODIFIER : mets ta photo dans le même dossier sous le nom photo.jpg (sinon rien ne s'affiche, c'est normal) -->
+    <div class="photo"><img src="photo.jpg" alt="Photo de Noa Faivre" onerror="this.parentNode.style.display='none'"></div>
+  </div>
+
+  <section id="formation">
+    <h2><span>01</span>Formation</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>BTS SIO – Services Informatiques aux Organisations</h3>
+        <p class="meta">En cours · 2026-2028</p>
+        <p class="txt">Lycée Pasteur, Dole</p>
+      </div>
+      <div class="card">
+        <h3>Baccalauréat professionnel CIEL</h3>
+        <p class="meta">Diplôme obtenu en 2026</p>
+        <p class="txt">Cybersécurité, Informatique et Réseaux, Électronique<br>Lycée Pasteur, Dole</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="experiences">
+    <h2><span>02</span>Expériences</h2>
+    <div class="grid">
+      <div class="card">
+        <h3>Acason – Orchamps</h3>
+        <p class="meta">Janvier 2026 · 6 semaines</p>
+        <ul>
+          <li>Mise à jour et création de pages du site internet</li>
+          <li>Gestion de documents et de factures</li>
+          <li>Découverte des outils professionnels</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Association St-Vit Informatique</h3>
+        <p class="meta">Mai 2025 · 4 semaines</p>
+        <ul>
+          <li>Vérification et test du fonctionnement des ordinateurs</li>
+          <li>Préparation des PC destinés à la vente</li>
+          <li>Tri et recyclage d'anciens ordinateurs hors service</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>Avenir Elec – Saint-Aubin</h3>
+        <p class="meta">Juin 2024 · 4 semaines · Électricité</p>
+        <ul>
+          <li>Découverte des installations électriques</li>
+          <li>Participation à des interventions de réparation électrique</li>
+          <li>Observation et aide lors des dépannages électriques</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h3>CHS Saint-Ylie</h3>
+        <p class="meta">Décembre 2023 · 2 semaines · Service informatique</p>
+        <ul>
+          <li>Découverte du service informatique</li>
+          <li>Observation des interventions techniques</li>
+          <li>Découverte des outils et équipements informatiques</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="competences">
+    <h2><span>03</span>Compétences</h2>
+    <div class="tags">
+      <span>Maintenance informatique</span>
+      <span>Diagnostic de PC</span>
+      <span>Matériel informatique</span>
+      <span>Systèmes Windows</span>
+      <span>Installation et configuration</span>
+      <span>Réseaux informatiques</span>
+      <span>Création de sites web</span>
+    </div>
+  </section>
+
+  <section id="projets">
+    <h2><span>04</span>Projets</h2>
+    <div class="grid">
+      <!-- MODIFIER : une carte par projet. Copie-colle un bloc "card" pour en ajouter. Supprime le 2e si tu n'en as qu'un. -->
+            <div class="card">
+        <h3>Création du site web d'Acason</h3>
+        <p class="meta">Stage chez Acason, Orchamps · Janvier 2026 · 6 semaines</p>
+        <ul>
+          <li>Création du site internet de l'entreprise avec un éditeur de site en ligne</li>
+          <li>Mise en page des pages et ajout des contenus</li>
+          <li>Outils utilisés : Squarespace</li>
+          <li>Résultat : site créé et mis en ligne</li>
+        </ul>
+      </div>
+            <div class="card">
+        <h3>Création d'un serveur Minecraft survie</h3>
+        <p class="meta">Projet personnel </p>
+        <ul>
+          <li>Mise en place d'un serveur Minecraft en survie, pour jouer avec des amis</li>
+          <li>Création d'une économie sur le serveur</li>
+          <li>Mise en place d'un système d'équipes entre les joueurs</li>
+          <li>Outils utilisés : Java</li>
+          <li>Résultat : serveur utilisé pendant plusieurs années par moi et mes amis</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2><span>05</span>Contact</h2>
+    <div class="grid">
+      <div class="card">
+        <!-- MODIFIER : ton email si besoin (2 endroits sur la ligne) -->
+        <h3>Email</h3><p class="txt"><a href="mailto:noa.faivre39@gmail.com">noa.faivre39@gmail.com</a></p>
+      </div>
+      <div class="card">
+        <!-- MODIFIER : remplace par ton numéro, ou supprime toute cette carte si tu ne veux pas l'afficher -->
+        <h3>Téléphone</h3><p class="txt">07 68 53 45 36</p>
+      </div>
+      <div class="card">
+        <!-- MODIFIER : ta ville (évite l'adresse complète sur internet) -->
+        <h3>Localisation</h3><p class="txt">Malange · Permis B et permis A1</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="interets">
+    <h2><span>06</span>Centres d'intérêt</h2>
+    <div class="tags">
+      <span>Motos et personnalisation</span>
+      <span>Jeux vidéo</span>
+      <span>Photographie</span>
+      <span>Montage photo</span>
+    </div>
+  </section>
+
+</div>
+
+<footer>© <span id="year"></span> Noa Faivre – Portfolio BTS SIO</footer>
+
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
